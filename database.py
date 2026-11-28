@@ -45,4 +45,10 @@ VALUES
 
 #Commit and close the connection
 conn.commit()
+<<<<<<< Updated upstream
 conn.close()
+=======
+conn.close()
+
+#inputting list of 20 vehicles
+>>>>>>> Stashed changes
